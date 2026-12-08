@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sweet Maze 🌸</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <main class="game-container">
+
+        <header class="header">
+            <div class="stars">✦ ˚｡⋆</div>
+            <h1>Sweet Maze</h1>
+            <p>Find your way to the magic exit! 🌷</p>
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <span>⏱️ Time</span>
+                <strong id="timer">00:00</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>👣 Moves</span>
+                <strong id="moves">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>🏆 Best</span>
+                <strong id="bestTime">--:--</strong>
+            </div>
+
+        </section>
+
+        <div class="level-label">
+            <span>🌸 Level 1</span>
+            <span>Let's play!</span>
+        </div>
+
+        <section id="maze" class="maze"></section>
+
+        <p class="instructions">
+            Use the arrow keys to move your little bunny 🐰
+        </p>
+
+        <div class="controls">
+
+            <button data-direction="up">↑</button>
+
+            <div class="horizontal-controls">
+                <button data-direction="left">←</button>
+                <button data-direction="down">↓</button>
+                <button data-direction="right">→</button>
+            </div>
+
+        </div>
+
+        <div class="buttons">
+            <button id="startBtn" class="start-btn">
+                Start Game ✨
+            </button>
+
+            <button id="restartBtn" class="restart-btn">
+                ↻ Restart
+            </button>
+        </div>
+
+        <footer>
+            Made with love ♡
+        </footer>
+
+    </main>
+
+    <div id="winMessage" class="win-overlay hidden">
+
+        <div class="win-card">
+            <div class="win-icon">🎀</div>
+
+            <h2>You did it!</h2>
+
+            <p>You found the magic exit! 🌸</p>
+
+            <p>Your time: <strong id="finalTime">00:00</strong></p>
+
+            <button id="playAgainBtn">
+                Play Again 💗
+            </button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
