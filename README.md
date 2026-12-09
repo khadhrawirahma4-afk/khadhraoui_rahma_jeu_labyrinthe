@@ -46,6 +46,13 @@ https://khadhrawirahma4-afk.github.io/khadhraoui_rahma_jeu_labyrinthe/
 - CSS3
 - JavaScript
 
+- ## 🎯 Comment jouer
+
+1. Cliquer sur « Start Game » pour lancer la partie et le chronomètre.
+2. Déplacer le lapin avec les flèches du clavier (ou W, A, S, D), ou avec les boutons à l'écran.
+3. Éviter les murs et atteindre la porte de sortie 🚪.
+4. Cliquer sur « Restart » pour recommencer.
+
 ## 👩‍💻 Réalisé par
 
 Rahma Khadhraoui
